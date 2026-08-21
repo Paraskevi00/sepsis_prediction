@@ -1,0 +1,17 @@
+seed: 42
+data:
+  window_size: 12
+  prediction_horizon: 6
+  eval_stride: 1
+inference:
+  batch_size: 256
+  num_workers: 0
+calibration:
+  ece_bins: 10
+conformal:
+  alpha: 0.1
+interpretability:
+  examples: 48
+  ig_steps: 16
+  patient_examples: 3
+  run_optional_shap: false

@@ -1,0 +1,7 @@
+{
+  "logistic_regression": 0.64471,
+  "xgboost": 0.56487,
+  "lstm": 0.49999999999999994,
+  "tcn": 0.47006,
+  "transformer": 0.61976
+}

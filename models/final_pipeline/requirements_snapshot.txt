@@ -1,0 +1,5 @@
+numpy==2.4.3
+pandas==2.3.3
+scikit-learn==1.8.0
+torch==2.12.1+cpu
+PyYAML==6.0.3

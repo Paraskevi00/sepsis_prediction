@@ -1,0 +1,4 @@
+patient_id,end_idx,y_true,calibrated_probability,prediction_set,top_features
+p018469,324,1,0.19133202323972975,{},"BaseExcess, Lactate, PTT"
+p018469,302,0,0.19099728930908322,{},"BaseExcess, Lactate, DBP"
+p018469,328,1,0.19082483875397613,{},"BaseExcess, Lactate, PTT"

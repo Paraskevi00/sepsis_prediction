@@ -1,0 +1,69 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# IDE / OS files
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Raw / generated data
+# =========================
+# PhysioNet raw dataset is very large and must be downloaded separately.
+data/raw/
+
+# Regenerated intermediate data.
+data/processed/
+
+# Split tables contain generated metadata and may include local file paths.
+data/splits/
+
+# =========================
+# Model training artifacts
+# =========================
+# Development / ablation checkpoints can be regenerated.
+models/checkpoints/
+
+
+# =========================
+# Large / generated predictions
+# =========================
+results/predictions/
+
+# FAST_RUN debug artifacts
+**/*_FAST.csv
+**/*_FAST.png
+**/*_FAST.pt
+
+# =========================
+# Temporary / local files
+# =========================
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+~$*

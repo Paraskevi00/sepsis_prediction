@@ -1,0 +1,42 @@
+seed: 42
+data:
+  window_size: 12
+  prediction_horizon: 6
+  train_stride: 2
+  eval_stride: 1
+training:
+  batch_size: 256
+  epochs: 8
+  learning_rate: 0.0003
+  weight_decay: 1.0e-05
+  patience: 3
+  num_workers: 0
+fast_run:
+  max_train_patients: 1200
+  max_val_patients: 300
+  max_test_patients: 300
+  epochs: 2
+  max_train_batches: 25
+  max_val_batches: 10
+  bootstrap_iterations: 50
+evaluation:
+  bootstrap_iterations: 300
+  confidence_level: 0.95
+  threshold_method: mcc
+models:
+  lstm:
+    hidden_dim: 48
+    num_layers: 1
+    dropout: 0.1
+  tcn:
+    channels:
+    - 48
+    - 48
+    kernel_size: 3
+    dropout: 0.1
+  transformer:
+    d_model: 48
+    nhead: 4
+    num_layers: 2
+    dim_feedforward: 96
+    dropout: 0.1
